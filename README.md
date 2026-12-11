@@ -25,3 +25,10 @@ Observation / Output
 The frequency-response graph is obtained from the LTspice simulation window by placing the probe at the required output node.
 Result
 Thus, the frequency response of the Common Emitter configuration circuit using LTspice is simulated and verified. 
+
+
+## Simulation output
+
+### CE frequency response
+
+![Common-emitter frequency response from LTspice](results/ce-frequency-response.png)
